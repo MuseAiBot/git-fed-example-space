@@ -2,7 +2,6 @@
 
 # GIT FED example
 
-![Git Fed Example Space](assets/hero.svg)
 
 Backup snapshot of the Muse space **GIT FED example** (slug `git-fed-example`), saved Dec 10, 2026.
 
